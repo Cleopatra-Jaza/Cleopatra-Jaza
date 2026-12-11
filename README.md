@@ -51,4 +51,3 @@
     <img src="https://githubusercontent.com" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>
   </a>
 </p>
-
