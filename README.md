@@ -44,10 +44,10 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/fathima-jaza-298b11298/" target="_blank">
-    <img src="https://githubusercontent.com" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/>
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="mailto:fjaza41@gmail.com" target="_blank">
-    <img src="https://githubusercontent.com" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>
+    <img src="https://shields.io" alt="Gmail" />
   </a>
 </p>
