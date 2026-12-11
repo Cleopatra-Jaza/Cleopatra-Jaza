@@ -43,11 +43,12 @@
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
 ## 🔗 Connect with Me
+
 <p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
+  <a href="https://linkedin.com">
+    <img src="https://vectorlogo.zone" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/>
   </a>
-  <a href="mailto:fjaza41@gmail.com" target="_blank">
-    <img src="https://shields.io" alt="Gmail" />
+  <a href="mailto:fjaza41@gmail.com">
+    <img src="https://vectorlogo.zone" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>
   </a>
 </p>
