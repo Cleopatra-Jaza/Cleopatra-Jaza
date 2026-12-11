@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- - 🚀 **Full-Stack TypeScript & AI Engineer** shipping production-ready SaaS MVPs & RAG pipelines.
+-  🚀 **Full-Stack TypeScript & AI Engineer** shipping production-ready SaaS MVPs & RAG pipelines.
 - 💻 **Core Stack:** Next.js 16, TypeScript, PostgreSQL, Prisma, Supabase, Stripe & Gemini AI.
 - 🌍 **Availability:** Open for **UK / EU Remote Contracts** (Seamless GMT/BST timezone overlap).
 - 🔥 **Top Builds:** [Documind AI](https://documind-ai-flax-ten.vercel.app/) • [Invoice SaaS](https://invoice-saas-one-lyart.vercel.app/) • [Crypto Tracker](https://crypto-tracker-kappa-ivory.vercel.app) • [jazz store](https://jazz-store.vercel.app/)
