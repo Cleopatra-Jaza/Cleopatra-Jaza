@@ -44,11 +44,5 @@
 
 ## 🔗 Connect with Me
 
-<p align="center">
-  <a href="https://linkedin.com">
-    <img src="https://vectorlogo.zone" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/>
-  </a>
-  <a href="mailto:fjaza41@gmail.com">
-    <img src="https://vectorlogo.zone" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>
-  </a>
-</p>
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **Email:** fjaza41@gmail.com
